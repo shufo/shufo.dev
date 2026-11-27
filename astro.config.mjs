@@ -18,7 +18,7 @@ export default defineConfig({
       },
     }),
     react(),
-    sitemap(),
+    sitemap({ xslURL: "/sitemap.xsl" }),
     vue(),
     astroImageTools,
     svelte(),
